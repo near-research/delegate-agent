@@ -1,9 +1,9 @@
-# Votron: NEAR AI Delegate
+# NEAR AI Delegate
 
 > [!WARNING]
 > This technology has not yet undergone a formal audit. Please conduct your own due diligence and exercise caution before integrating or relying on it in production environments.
 
-Votron detects House of Stake proposals, evaluates them using NEAR AI, and casts on-chain votes with veNEAR voting power delegated to it.
+This agent detects House of Stake proposals, evaluates them using NEAR AI, and casts on-chain votes with veNEAR voting power delegated to it.
 
 _Built with the [Shade Agent framework](https://docs.near.org/ai/shade-agents/introduction)_
 
@@ -63,7 +63,7 @@ near account create-account sponsor-by-faucet-service <example.testnet> autogene
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/neargov/votron && cd votron
+git clone https://github.com/near-research/delegate-agent && cd delegate-agent
 ```
 
 2. **Install dependencies:**

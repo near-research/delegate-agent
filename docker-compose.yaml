@@ -10,6 +10,7 @@ services:
       NEAR_RPC_URL: ${NEAR_RPC_URL}
       NEAR_AI_CLOUD_API_KEY: ${NEAR_AI_CLOUD_API_KEY}
       AGENT_ACCOUNT_ID: ${AGENT_ACCOUNT_ID}
+      AGENT_CONTRACT_ID: ${AGENT_CONTRACT_ID}
       VOTING_CONTRACT_ID: ${VOTING_CONTRACT_ID}
     platform: linux/amd64 # Explicitly set for TDX
     # shade-agent-api-image
@@ -25,7 +26,7 @@ services:
       NEAR_AI_CLOUD_API_KEY: ${NEAR_AI_CLOUD_API_KEY}
     platform: linux/amd64 # Explicitly set for TDX
     # shade-agent-app-image
-    image: jwaup/votron@sha256:2a2f4704345359172f31e992188c60c2cbff4c2151dceeabccf472bad8031243
+    image: neargov/aide@sha256:2a2f4704345359172f31e992188c60c2cbff4c2151dceeabccf472bad8031243
     container_name: shade-agent-app
     ports:
       - "3000:3000"

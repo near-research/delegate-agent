@@ -412,6 +412,9 @@ export async function fetchAccountProofForSnapshot(
     },
   };
 
+  const proofRpc =
+    process.env.NEAR_RPC_JSON || "https://archival-rpc.testnet.near.org";
+
   console.log(
     "📡 Fetching account proof",
     JSON.stringify(
@@ -419,14 +422,14 @@ export async function fetchAccountProofForSnapshot(
         accountId,
         venearAccountId: VENEAR_CONTRACT_ID,
         blockHeight,
-        rpcUrl: NEAR_RPC_JSON,
+        rpcUrl: proofRpc,
       },
       null,
       2
     )
   );
 
-  const res = await fetch(NEAR_RPC_JSON, {
+  const res = await fetch(proofRpc, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(payload),

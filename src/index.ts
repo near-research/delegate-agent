@@ -186,7 +186,7 @@ app.get("/api/agent-status", async (c) => {
     }
 
     const agentContract: string =
-      process.env.AGENT_CONTRACT_ID || "ac-proxy.votron.testnet";
+      process.env.AGENT_CONTRACT_ID || "ac-proxy.neargov.testnet";
 
     try {
       const agentCheckResult = await queuedAgent("view", {
@@ -246,7 +246,7 @@ app.get("/api/agent-status", async (c) => {
   } catch (error: any) {
     console.error("❌ Agent status check failed:", error);
     const agentContractFallback: string =
-      process.env.AGENT_ACCOUNT_ID || "ac-proxy.votron.testnet";
+      process.env.AGENT_CONTRACT_ID || "ac-proxy.neargov.testnet";
     return c.json(
       {
         error: error.message,
